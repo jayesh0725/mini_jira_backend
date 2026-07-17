@@ -1,9 +1,10 @@
 const mysql = require('mysql2');
+require('dotenv').config();
 
 const db = mysql.createConnection({
   host: 'localhost',
   user: 'root',
-  password: 'your_actual_password',
+  password: process.env.DB_PASSWORD,
   database: 'mini_jira'
 });
 
